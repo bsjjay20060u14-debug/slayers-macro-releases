@@ -1,0 +1,11 @@
+{
+  "tag": "macro-v4.9.197",
+  "manifest": {
+    "schema": 1,
+    "version": "4.9.197",
+    "sha256": "0b7ec40b129ee725f2672e72b0b4f628f6f609502a79f42b2830e7ec6b93ba9b",
+    "size": 32001666,
+    "zip_url": "https://github.com/bsjjay20060u14-debug/slayers-macro-releases/releases/download/macro-v4.9.197/MobBoss-v4.9.197.zip",
+    "min_launcher": "1.4.3"
+  }
+}
