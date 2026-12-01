@@ -2,7 +2,7 @@
 
 ## 처음 설치
 
-### [런처 설치 파일 다운로드 — SlayersLauncherSetup.exe](https://github.com/bsjjay20060u14-debug/slayers-macro-releases/releases/latest/download/SlayersLauncherSetup.exe)
+### 런처 설치 파일 — SlayersLauncherSetup.exe
 
 다운로드한 **SlayersLauncherSetup.exe 파일 하나**를 실행하세요. 압축을 직접 해제할 필요 없이 런처가 설치됩니다.
 
@@ -18,7 +18,7 @@
 
 ## First installation
 
-### [Download the launcher installer — SlayersLauncherSetup.exe](https://github.com/bsjjay20060u14-debug/slayers-macro-releases/releases/latest/download/SlayersLauncherSetup.exe)
+### Launcher installer — SlayersLauncherSetup.exe
 
 Run the single **SlayersLauncherSetup.exe** file. The installer extracts and installs the launcher automatically.
 
